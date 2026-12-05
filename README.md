@@ -15,6 +15,9 @@ a9f8585c-automatic:0-15716817420238260090-lawsuit  →  1571681-74.2023.8.26.009
 showprocess/
 ├── manifest.json     # Manifest V3: content script em world MAIN, document_start
 ├── showprocess.js    # interceptação de fetch/XHR, varredura de <script> e painel
+├── icons/            # ícone da extensão: olho do Lucide (licença ISC) sobre o azul do painel
+│   ├── icon.svg      # original editável
+│   └── icon16/32/48/128.png
 └── README.md
 ```
 
