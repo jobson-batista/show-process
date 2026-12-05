@@ -37,7 +37,7 @@ Sem permissões extras, popup ou service worker. A extensão só roda em `https:
 - **Copiar todos**: copia todos os números, um por linha.
 - **Baixar CSV**: salva `showprocess-AAAA-MM-DD.csv` (UTF-8 com BOM, separador `;`), com as colunas `numero_cnj; numero_20_digitos; tribunal; titulo; url; lawsuitId`. Abre direto no Excel.
 - **Reescanear**: lê de novo os dados embutidos na página.
-- Clique no cabeçalho azul para minimizar ou expandir o painel.
+- Use o botão de seta no cabeçalho azul (ou Tab + Enter) para minimizar ou expandir o painel.
 
 ## Depois de mudar o código
 

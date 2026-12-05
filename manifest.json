@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "ShowProcess",
+  "version": "1.0.0",
+  "description": "Mostra os números CNJ dos processos listados nas páginas de pessoas e empresas do JusBrasil.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.jusbrasil.com.br/*"],
+      "js": ["showprocess.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
