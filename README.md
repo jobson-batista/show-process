@@ -56,4 +56,3 @@ Sem permissões extras, popup ou service worker. A extensão só roda em `https:
 | Depurar pelo console | Abra o DevTools (F12) → Console e digite `__showprocess.processos` para ver o que foi capturado. |
 
 A interceptação fica toda dentro de `try/catch` e só lê uma cópia das respostas (`resp.clone()`), então o site funciona normalmente mesmo se algo falhar na extensão.
-# show-process
